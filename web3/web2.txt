@@ -1,0 +1,75 @@
+====================================================
+RELATÓRIO FINAL — AGÊNCIA DIGITAL (TEMA 02)
+Estratégia de Conteúdo Avançada
+Data: 26/11/2026, 16:03:43
+Missões concluídas: 12 de 12
+====================================================
+
+🏪 NEGÓCIO ESCOLHIDO
+Nome: SupleMais
+Tipo: Loja virtual
+Descrição: suplementos totalmente puros e originais para que você possa alcançar o máximo de sua performance 
+
+----------------------------------------------------
+🎯 MISSÕES PRÁTICAS
+----------------------------------------------------
+[✔] 🎭 Persona
+    → Gabriel Ganley, 22 anos, fisiculturista. Usa suplementos todos os dias para bater suas metas de proteína e para melhorar sua performance na academia 
+
+[✔] 🎯 Objetivo SMART
+    → Aumentar em 30% o número de visitantes do site da NutriVita Suplementos em 3 meses
+
+[✔] 🗺️ Jornada do Consumidor
+    → O cliente descobre a loja por meio de publicações no Instagram ou pesquisas no Google. Depois, acessa o site, conhece os produtos, compara preços, verifica as informações e avaliações. Por fim, escolhe a loja e realiza sua compra.
+
+[✔] 💡 Tópicos de Conteúdo
+    → O que são suplementos alimentares e qual sua finalidade?    Como identificar informações importantes nos rótulos dos produtos?    A importância de uma alimentação equilibrada.    Como escolher uma loja de suplementos confiável?    Diferenças entre as categorias de produtos de nutrição esportiva.
+
+[✔] ✍️ Conteúdo (publicação)
+    → 🏋️ Conheça a SupleMais!  Está procurando uma loja de suplementos com variedade, qualidade e praticidade?  Na SupleMais, você encontra diferentes categorias de produtos de nutrição esportiva, informações transparentes e uma experiência de compra simples e segura.  Nosso objetivo é oferecer praticidade e confiança para quem busca conhecer melhor o universo da nutrição esportiva.  💚 SupleMais: qualidade e confiança em um só lugar!  📲 Acesse nossa loja e conheça nossos produtos!  #SupleMais #Suplementos #NutriçãoEsportiva #LojaVirtual
+
+[✔] 📢 Distribuição
+    → Instagram: publicações, stories e vídeos curtos apresentando a loja e seus produtos.    Google: utilização de estratégias de SEO para aparecer nas pesquisas relacionadas a suplementos.    WhatsApp Business: atendimento ao cliente, divulgação de novidades e suporte durante a compra.
+
+[✔] 🎯 Personalização
+    → Versão A (pessoas que praticam atividades físicas): "Conheça nossa variedade de produtos de nutrição esportiva e encontre informações para fazer escolhas conscientes."    Versão B (pessoas interessadas em alimentação e bem-estar): "Descubra diferentes categorias de suplementos e conheça melhor os produtos disponíveis na NutriVita."
+
+[✔] 🔍 SEO
+    → Palavra-chave: Loja de suplementos online.    Título: SupleMais | Loja de Suplementos Online.    Descrição: Encontre variedade de suplementos alimentares e produtos de nutrição esportiva na NutriVita. Conheça nossa loja e confira nossos produtos.
+
+[✔] ❤️ Engajamento
+    → Conheça a SupleMais! Acesse nossa loja, confira nossas categorias de produtos e descubra nossas novidades. Qual categoria de produtos você gostaria de conhecer primeiro? Conte para nós nos comentários!
+
+[✔] 🔄 Iteração
+    → A loja acompanhará mensalmente o número de visitantes, visualizações dos produtos, cliques e vendas realizadas. Com esses dados, será possível identificar quais publicações atraem mais clientes, testar diferentes formatos de divulgação e melhorar as estratégias de marketing para aumentar os resultados.
+
+[✔] 🚀 Tendências
+    → Uma tendência importante é o crescimento dos vídeos curtos nas redes sociais. A SupleMais poderá produzir vídeos para Instagram Reels e TikTok apresentando produtos, mostrando novidades, explicando informações dos rótulos e divulgando ofertas.
+
+[✔] 🕵️ Concorrência
+    → Um concorrente do segmento é a Growth Supplements. A empresa possui presença digital, variedade de produtos e divulgação nas redes sociais. Uma oportunidade para a SupleMais é investir em atendimento personalizado, conteúdo educativo, facilidade de navegação e comunicação próxima com os clientes.
+
+----------------------------------------------------
+📄 PÁGINA DE CONTEÚDO (mini-editor)
+----------------------------------------------------
+Título SEO: SupleMais | Loja de Suplementos Online
+URL amigável: https://seusite.com.br/SupleMais
+Meta description: Conheça a SupleMais Suplementos, sua loja online de suplementos alimentares e produtos de nutrição esportiva. Variedade, qualidade e praticidade.
+Corpo do conteúdo:
+# Bem-vindo à SupleMais!
+
+A SupleMais é uma loja especializada em suplementos alimentares e produtos de nutrição esportiva.
+
+Nosso objetivo é oferecer uma experiência de compra prática, com variedade de produtos, informações transparentes e atendimento de qualidade.
+
+Em nossa loja, você encontra diferentes categorias de produtos, além de novidades e conteúdos informativos sobre o universo da nutrição.
+
+Trabalhamos para proporcionar confiança, praticidade e facilidade durante toda a experiência de compra.
+
+**SupleMais — qualidade, variedade e confiança em um só lugar!**
+
+Conheça nossa loja e confira nossos produtos.
+
+====================================================
+FIM DO RELATÓRIO
+====================================================
