@@ -1,0 +1,613 @@
+{
+  "schema": "BuscaWeb-Site-Telemetry",
+  "exportedAt": "2026-11-26T20:04:34.533Z",
+  "seoMeta": {
+    "title": "SupleMais | Loja de Suplementos Online",
+    "metaDescription": "Na SupleMais você encontra suplementos alimentares e produtos de nutrição esportiva. Conheça nossas categorias e confira as novidades.",
+    "canonical": "https://almeida-cma.github.io/adm_web02/projeto.html",
+    "htmlLang": "pt-BR",
+    "hasViewport": true,
+    "h1Count": 1,
+    "h2Count": 3,
+    "h3Count": 6,
+    "totalImages": 0,
+    "imagesWithoutAlt": 0,
+    "hasSchemaJsonLd": true,
+    "ctaCount": 12,
+    "wordCount": 321
+  },
+  "eventos": [
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "page_view",
+      "timestamp": 1795723382267,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "SupleMais | Loja de Suplementos Online"
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "time_on_section",
+      "timestamp": 1795723382347,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "time_on_section",
+      "timestamp": 1795723385516,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 382,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 3
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "scroll",
+      "timestamp": 1795723385783,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 696,
+      "dados": {
+        "profundidade": 50
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "time_on_section",
+      "timestamp": 1795723386050,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 957,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "scroll",
+      "timestamp": 1795723386260,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1051,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "scroll",
+      "timestamp": 1795723386400,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1400,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723389206,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1200,
+      "dados": {
+        "x": 644,
+        "y": 253,
+        "scrollY": 1200
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "form_start",
+      "timestamp": 1795723394381,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1200,
+      "dados": {}
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723400317,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1200,
+      "dados": {
+        "x": 646,
+        "y": 327,
+        "scrollY": 1200
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723406006,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1200,
+      "dados": {
+        "x": 519,
+        "y": 419,
+        "scrollY": 1200
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723410654,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1200,
+      "dados": {
+        "x": 430,
+        "y": 394,
+        "scrollY": 1200
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723411774,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1300,
+      "dados": {
+        "x": 568,
+        "y": 392,
+        "scrollY": 1300
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723413166,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1300,
+      "dados": {
+        "x": 430,
+        "y": 376,
+        "scrollY": 1300
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723413813,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1300,
+      "dados": {
+        "x": 595,
+        "y": 488,
+        "scrollY": 1300
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "cta_click",
+      "timestamp": 1795723423117,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1300,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar mensagem →",
+        "x": 582,
+        "y": 569
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723423118,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1300,
+      "dados": {
+        "x": 582,
+        "y": 569,
+        "scrollY": 1300
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "form_submit",
+      "timestamp": 1795723423118,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1300,
+      "dados": {
+        "nome_mascarado": "gabriel ***",
+        "email_mascarado": "ga***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Informações sobre produtos",
+        "persona_hint": "interessado",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 22
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723425253,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 518,
+        "y": 164,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723430757,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 506,
+        "y": 264,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723437261,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 566,
+        "y": 380,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723437637,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 572,
+        "y": 368,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723439126,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 430,
+        "y": 330,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723439845,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 584,
+        "y": 453,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723440678,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 430,
+        "y": 412,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723441133,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 568,
+        "y": 532,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "cta_click",
+      "timestamp": 1795723449181,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar mensagem →",
+        "x": 814,
+        "y": 613
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723449182,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 814,
+        "y": 613,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "form_submit",
+      "timestamp": 1795723449182,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "nome_mascarado": "lucas ***",
+        "email_mascarado": "lu***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Dúvidas / Outro",
+        "persona_hint": "cliente",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 19
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723450045,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 603,
+        "y": 190,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723452206,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 591,
+        "y": 270,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723458733,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 542,
+        "y": 349,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723459966,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 430,
+        "y": 330,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723461173,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 588,
+        "y": 528,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "cta_click",
+      "timestamp": 1795723467077,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar mensagem →",
+        "x": 766,
+        "y": 605
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "click",
+      "timestamp": 1795723467078,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "x": 766,
+        "y": 605,
+        "scrollY": 1264
+      }
+    },
+    {
+      "sessao": "sess_mwxzc5iy",
+      "tipo": "form_submit",
+      "timestamp": 1795723467078,
+      "url": "https://limcz1337.github.io/web3/",
+      "viewport": {
+        "w": 1366,
+        "h": 641
+      },
+      "scrollY": 1264,
+      "dados": {
+        "nome_mascarado": "luiz ***",
+        "email_mascarado": "lu***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Preços e disponibilidade",
+        "persona_hint": "cliente",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 16
+      }
+    }
+  ]
+}
